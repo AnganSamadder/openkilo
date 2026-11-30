@@ -8,6 +8,8 @@ Access **40+ free AI models** through Kilo Gateway. Zero-config, no API key requ
 
 ## Installation
 
+> **OpenCode 2.x:** use `"plugins"` instead of `"plugin"` in the config examples below. The package keeps its V1 entrypoint available for older installs.
+
 ### 🤖 Let an LLM do it (Recommended)
 
 Paste this into any LLM agent (OpenCode, Claude Code, Cursor, etc.):

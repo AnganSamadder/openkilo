@@ -51,7 +51,7 @@ src/
 ### Kilo Gateway
 
 - **URL**: `https://api.kilo.ai/api/openrouter/`
-- **NPM**: `@openrouter/ai-sdk-provider` (OpenRouter-compatible)
+- **NPM**: `@openrouter/ai-sdk-provider` (V1); `@opencode/ai/providers/openrouter` (V2)
 - **Auth**: Uses `apiKey: "anonymous"` for free models
 - **Models API**: `https://api.kilo.ai/api/openrouter/models`
 
@@ -103,7 +103,7 @@ This project uses GitHub Actions for automated releases.
 
 | File | Purpose |
 |------|---------|
-| `~/.config/opencode/opencode.json` | OpenCode config (add `"openkilo"` to plugin array) |
+| `~/.config/opencode/opencode.json` | OpenCode config (add `"openkilo"` to `plugin`; use `plugins` on OpenCode 2.x) |
 | `~/.config/openkilo/auth.json` | Stored credentials |
 | `~/.cache/openkilo/gateway-models.json` | Model registry cache |
 
